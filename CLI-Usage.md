@@ -1,15 +1,15 @@
-BinForge includes two CLI tools, `blobgen` and `ESP32-BinForge-CLI`
+BinForge provides two CLI tools for working with firmware blobs and managing .bin files: `blobgen` and `ESP32-BinForge-CLI`.
 
-`blobgen`  
-This tool is used to create blobs of specific sizes.
+## blobgen  
+This tool is used to create reserved binary blobs of specific sizes.
 
 Usage: 
 ```
 blobgen <num_bytes> <output.h>
 ```
 
-`ESP32-BinForge-CLI`  
-This tool has 3 possible functions depending on the arguments.
+## ESP32-BinForge-CLI  
+This tool provides several functions depending on the arguments passed.
   
 Usage:  
 ```
