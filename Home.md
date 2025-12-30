@@ -10,4 +10,4 @@
 
 With BinForge, developers have a **reserved binary blob** they can use for any purpose. The framework can detect whether the blob has been modified, while the BinForge tool can safely inject data and regenerate the CRC to keep the firmware executable after flashing.
 
-BinForge also includes **CLI tools for cross-platform automation**, making it easy to integrate into scripts, CI pipelines, or batch workflows.
+BinForge also includes **[CLI tools](https://github.com/Mr-PauI/ESP32-BinForge/wiki/CLI-Usage) for cross-platform automation**, making it easy to integrate into scripts, CI pipelines, or batch workflows.
