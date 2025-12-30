@@ -1,3 +1,5 @@
+## Re‑injecting data into modified firmware images
+
 By default, BinForge replaces the magic blob sequence during injection. Once modified, the resulting firmware image no longer contains the magic sequence and cannot be processed again by BinForge.
 
 Advanced users may intentionally include the original 32‑byte magic sequence at the start of the injected payload. When done, the resulting firmware image remains reinjectable, allowing repeated post‑build modifications of the same image.
